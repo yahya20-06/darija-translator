@@ -1,0 +1,16 @@
+# Compiled classes / Maven / IntelliJ
+target/
+out/
+*.class
+*.war
+*.jar
+.idea/
+*.iml
+
+# Environment / Secrets
+.env
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
